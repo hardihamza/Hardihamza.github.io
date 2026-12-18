@@ -1,8 +1,8 @@
-const V = 'apps-v3';
+const V = 'apps-v4';
 const API = 'https://api.alquran.cloud/v1/page/';
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(V).then(c => Promise.all(['/', '/quranR.html', '/manifest.json', '/manifest-words.json', '/icon-192.png', '/icon-512.png', '/icon-words-192.png', '/icon-words-512.png'].map(x => c.add(x).catch(() => {})))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(V).then(c => Promise.all(['/', '/quranR.html', '/about.html', '/manifest-about.json', '/manifest.json', '/manifest-words.json', '/icon-192.png', '/icon-512.png', '/icon-words-192.png', '/icon-words-512.png'].map(x => c.add(x).catch(() => {})))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
